@@ -11,8 +11,8 @@ body {
     font-size: 16px;
     line-height: 1.6;
     color: #333;
-    background-color: #1f2937;
-    padding: 20px;
+    background-color: #ffffff;
+   /* padding: 20px;*/
 }
 
 img {
@@ -109,4 +109,36 @@ ul {
     padding: 10px 40px;
     font-size: 18px;
     border-radius: 10px;
+}
+
+.content h2 {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    text-align: center;
+}
+
+.content {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.content .container {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin: 40px auto;
+}
+
+.content .box {
+    flex: 1;
+    color: #1f2937;
+    border-radius: 10px;
+    margin: 20px 10px;
+    border: 5px solid #3882f6;
+    box-shadow: 0 3px 5px rgb(138, 174, 218)(0, 0, 0, 0.6);
+    padding: 15px 20px;
+    font-size: 18px;
+    line-height: 1.5;
 }
