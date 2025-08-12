@@ -9,9 +9,18 @@
 body {
     font-family: 'Roboto', sans-serif;
     font-size: 16px;
-    line-height: 1.5;
-    color: #fff;
-    background-color: #1F2937;
+    line-height: 1.6;
+    color: #333;
+    background-color: #1f2937;
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;
+}
+
+h1 {
+    margin-bottom: 15px;
 }
 
 ul {
@@ -24,17 +33,18 @@ ul {
     padding: 0 30px;
 }
 
+/* Logo styling */
+.navbar {
+    background-color: #1f2937;
+    color: #F9faf8;
+    height: 60px;
+}
 .navbar .logo {
-    font-size: x-large;
+    font-size: 24px;
     font-weight: bold;
 }
 
-.navbar a {
-    color: #8b919d;
-    text-decoration: none;
-    font-size: 18px;
-}
-
+/* Navbar container */
 .navbar .container {
     display: flex;
     justify-content: space-between;
@@ -42,6 +52,14 @@ ul {
     height: 100%;
 }
 
+/* Navigation links */
+.navbar a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Navigation list */
 .navbar ul {
     display: flex;
     justify-content: space-around;
@@ -51,3 +69,44 @@ ul {
     margin-left: 20px;
 }
 
+/* Intro section styling */
+.intro {
+    background-color: #1f2937;
+    color: #F9faf8;
+    min-height: 300px;
+}
+
+.intro h1 {
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.intro img {
+    max-width: 400px;
+    margin: 20px 0;
+    padding: 20px 0;
+}
+
+.intro .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.intro p {
+    font-size: 18px;
+    color: #e5e7eb;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.intro button {
+    background-color: #3882f6;
+    color: #fff;
+    border: none;
+    padding: 10px 40px;
+    font-size: 18px;
+    border-radius: 10px;
+}
