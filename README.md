@@ -1,4 +1,4 @@
-# CLG-Landing-pages
+# Odin-Landing-pages
 # Web Page from Design
 
 ## Overview
@@ -42,3 +42,4 @@ Image by Tom Fisk (https://www.instagram.com/fisk.tom/#) – CC BY 4.0
 - Hero section (top heading)
 - 4 main content sections
 - Footer
+
