@@ -26,7 +26,7 @@ Some good free image sites:
 - [Unsplash](https://unsplash.com)
 
 **Example Credit:**
-Image by Jane Doe (https://janedoe.com) – CC BY 4.0
+Image by Tom Fisk (https://www.instagram.com/fisk.tom/#) – CC BY 4.0
 
 ---
 
