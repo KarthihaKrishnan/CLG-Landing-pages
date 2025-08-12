@@ -207,3 +207,11 @@ ul {
     background-color: #3882f6;
     cursor: pointer;
 }
+
+footer {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    text-align: center;
+    margin: 25px 0;
+    padding: 25px 0;
+}
