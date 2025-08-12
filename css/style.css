@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
 
 * {
     box-sizing: border-box;
@@ -119,7 +119,6 @@ ul {
 }
 
 .content {
-    max-width: 900px;
     margin: 40px auto;
     padding: 0 20px;
 }
@@ -141,4 +140,30 @@ ul {
     padding: 15px 20px;
     font-size: 18px;
     line-height: 1.5;
+}
+
+.quote-section .container {
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+}
+
+.quote-section {
+    background-color: #e5e7eb;
+}
+
+.quote {
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 300;
+    color: #374151;
+    padding: 40px 5px 0px 60px;
+}
+
+.author {
+    font-size: 24px;
+    font-weight: 900;
+    color: #1f2937;
+    text-align: right;
 }
